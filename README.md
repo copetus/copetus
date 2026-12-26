@@ -31,11 +31,28 @@ I led design for how people discover, browse, and learn from content on O’Reil
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Kong Developer Portal](https://copetus.github.io/kong-dev-portal/)
+
+I designed these experiences to help admins see when an identity provider controls team membership. You can map groups to teams, search for a team by name, and edit or reorganize portal pages.
+
+</td>
+<td width="50%" valign="top">
+
+**Jump to a view**
+
+- [IdP team mapping](https://copetus.github.io/kong-dev-portal/?view=team-mapping)
+- [Team search in Developers](https://copetus.github.io/kong-dev-portal/?view=team-search)
+- [Page editor](https://copetus.github.io/kong-dev-portal/?view=page-editor)
+
+</td>
+</tr>
 </table>
 
 | Prototype | What you can do |
 | --- | --- |
-| **[Kong Developer Portal](https://copetus.github.io/kong-dev-portal/)** | Map identity provider groups to teams, review membership, and edit portal pages. |
 | **[Conversational learning](https://copetus.github.io/ai-prompting-tutorial/)** | Practice writing AI prompts in a guided conversation. |
 | **[ShiftBoard](https://copetus.github.io/shiftboard-prototype/)** | Review shift coverage and assign tasks to operators. |
 
