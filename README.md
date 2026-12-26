@@ -4,9 +4,9 @@ I make thoughtful digital experiences and explore the craft behind clear, useful
 
 > Practicing the art of the obvious.
 
-## [View my portfolio](https://salomono.com/)
+### [View my portfolio](https://salomono.com/)
 
-My case studies cover the problems I worked on, the design decisions I made, and what changed. [Portfolio source code](https://github.com/copetus/portfolio-site)
+I designed and built my portfolio myself using AI-assisted development tools. You can [inspect the source code](https://github.com/copetus/portfolio-site) to see how I put it together.
 
 ## Product prototypes
 
