@@ -2,8 +2,6 @@
 
 I make thoughtful digital experiences and explore the craft behind clear, useful products.
 
-> Practicing the art of the obvious.
-
 ### [View my portfolio](https://salomono.com/)
 
 I designed and built my portfolio myself using AI-assisted development tools. You can [inspect the source code](https://github.com/copetus/portfolio-site) to see how I put it together.
