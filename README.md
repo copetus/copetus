@@ -14,7 +14,7 @@ My case studies cover the problems I worked on, the design decisions I made, and
 <tr>
 <td width="50%" valign="top">
 
-### [O’Reilly Learning Platform](https://copetus.github.io/oreilly-labs-prototype/home.html)
+**[O’Reilly Learning Platform](https://copetus.github.io/oreilly-labs-prototype/home.html)**
 
 I led design for how people discover, browse, and learn from content on O’Reilly. This prototype connects those experiences, from exploring a topic to taking a course or working through a lab. I’ve also revisited a few of the designs to show how I’d approach them today.
 
@@ -34,7 +34,7 @@ I led design for how people discover, browse, and learn from content on O’Reil
 <tr>
 <td width="50%" valign="top">
 
-### [Kong Developer Portal](https://copetus.github.io/kong-dev-portal/)
+**[Kong Developer Portal](https://copetus.github.io/kong-dev-portal/)**
 
 I designed these experiences to help admins see when an identity provider controls team membership. You can map groups to teams, search for a team by name, and edit or reorganize portal pages.
 
@@ -49,12 +49,23 @@ I designed these experiences to help admins see when an identity provider contro
 
 </td>
 </tr>
-</table>
+<tr>
+<td width="50%" valign="top">
 
-| Prototype | What you can do |
-| --- | --- |
-| **[Conversational learning](https://copetus.github.io/ai-prompting-tutorial/)** | Practice writing AI prompts in a guided conversation. |
-| **[ShiftBoard](https://copetus.github.io/shiftboard-prototype/)** | Review shift coverage and assign tasks to operators. |
+**[Conversational Learning](https://copetus.github.io/ai-prompting-tutorial/)**
+
+I designed this tutorial as a conversation so learners can practice writing AI prompts as they work through the lesson.
+
+</td>
+<td width="50%" valign="top">
+
+**[ShiftBoard](https://copetus.github.io/shiftboard-prototype/)**
+
+Dispatchers use ShiftBoard to assign housekeeping tasks and track progress throughout each shift. It’s part of Alivra, a platform Compass Digital built to bring its healthcare operations tools together.
+
+</td>
+</tr>
+</table>
 
 ## Interaction experiments
 
