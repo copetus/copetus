@@ -1,6 +1,4 @@
-# Hi, I'm Salomon
-
-I design thoughtful digital experiences that simply work.
+# I design thoughtful digital experiences that simply work.
 
 ### [View my portfolio](https://salomono.com/)
 
