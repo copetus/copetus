@@ -63,6 +63,7 @@ Dispatchers use ShiftBoard to assign housekeeping tasks and track progress throu
 </tr>
 </table>
 
+<!--
 ## Interaction experiments
 
 ### O’Reilly Learning Platform
@@ -78,3 +79,4 @@ Dispatchers use ShiftBoard to assign housekeeping tasks and track progress throu
 ### Pointer behavior
 
 [Dot cursor](https://copetus.github.io/JsBin-Experiments/bins/dot-cursor.html)
+-->
