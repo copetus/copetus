@@ -4,34 +4,53 @@ I make thoughtful digital experiences and explore the craft behind clear, useful
 
 > Practicing the art of the obvious.
 
-## Live prototypes
+## [View my portfolio](https://salomono.com/)
 
-- **[Kong Developer Portal](https://copetus.github.io/kong-dev-portal/)** — Map identity provider groups to teams, review membership, and edit portal pages.
-- **[Conversational learning](https://copetus.github.io/ai-prompting-tutorial/)** — Practice writing AI prompts in a guided conversation.
-- **[O’Reilly Labs](https://copetus.github.io/oreilly-labs-prototype/)** — Work through a TensorFlow lesson with an editable workspace and a simulated terminal.
-- **[ShiftBoard](https://copetus.github.io/shiftboard-prototype/)** — Review shift coverage and assign tasks to operators.
+My case studies cover the problems I worked on, the design decisions I made, and what changed. [Portfolio source code](https://github.com/copetus/portfolio-site)
 
-<details>
-<summary>More O’Reilly Labs demos</summary>
+## Product prototypes
 
-- [Interactive catalog](https://copetus.github.io/oreilly-labs-prototype/listing.html) · [Lab overview](https://copetus.github.io/oreilly-labs-prototype/lab-detail.html)
-- [Sandbox overview](https://copetus.github.io/oreilly-labs-prototype/sandbox-detail.html) · [Sandbox workspace](https://copetus.github.io/oreilly-labs-prototype/sandbox.html)
-- [Lesson components](https://copetus.github.io/oreilly-labs-prototype/components.html) · [Task feedback animation playground](https://copetus.github.io/oreilly-labs-prototype/animation-playground.html)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+### [O’Reilly Learning Platform](https://copetus.github.io/oreilly-labs-prototype/home.html)
 
-<details>
-<summary>Interaction experiments</summary>
+I led design for how people discover, browse, and learn from content on O’Reilly. This prototype connects those experiences, from exploring a topic to taking a course or working through a lab. I’ve also revisited a few of the designs to show how I’d approach them today.
 
-- **Reading and notes** · [Add a note](https://copetus.github.io/JsBin-Experiments/bins/orm-add-note-modal.html) · [Note indicator](https://copetus.github.io/JsBin-Experiments/bins/orm-note-indicator.html) · [Highlight focus](https://copetus.github.io/JsBin-Experiments/bins/orm-highlight-focus.html) · [Annotation colors](https://copetus.github.io/JsBin-Experiments/bins/orm-ucv-annotations-color-options.html)
-- **Learning interfaces** · [Video lesson controls](https://copetus.github.io/JsBin-Experiments/bins/incontent-ui.html) · [Assistant focus effect](https://copetus.github.io/JsBin-Experiments/bins/orm-focused-effect.html) · [Draggable author widget](https://copetus.github.io/JsBin-Experiments/)
-- **Pointer behavior** · [Dot cursor](https://copetus.github.io/JsBin-Experiments/bins/dot-cursor.html)
+</td>
+<td width="50%" valign="top">
 
-</details>
+**Jump to a view**
 
-## Around Here
+- **Browse** · [Topics](https://copetus.github.io/oreilly-labs-prototype/topics.html) · [Author](https://copetus.github.io/oreilly-labs-prototype/author.html) · [Cloud labs](https://copetus.github.io/oreilly-labs-prototype/listing.html)
+- **Labs** · [Catalog](https://copetus.github.io/oreilly-labs-prototype/listing.html?type=labs) · [Details](https://copetus.github.io/oreilly-labs-prototype/lab-detail.html) · [Workspace](https://copetus.github.io/oreilly-labs-prototype/)
+- **Sandboxes** · [Details](https://copetus.github.io/oreilly-labs-prototype/sandbox-detail.html) · [Workspace](https://copetus.github.io/oreilly-labs-prototype/sandbox.html)
+- **Video courses** · [Details](https://copetus.github.io/oreilly-labs-prototype/course-detail.html) · [Lesson](https://copetus.github.io/oreilly-labs-prototype/course.html)
+- **Audiobooks** · [Details](https://copetus.github.io/oreilly-labs-prototype/audiobook-detail.html) · [Player](https://copetus.github.io/oreilly-labs-prototype/audiobook.html)
 
-- [Portfolio](https://salomono.com)
-- [Portfolio site source](https://github.com/copetus/portfolio-site)
+</td>
+</tr>
+</table>
 
-This is my home for the work, experiments, and ideas I share on GitHub.
+| Prototype | What you can do |
+| --- | --- |
+| **[Kong Developer Portal](https://copetus.github.io/kong-dev-portal/)** | Map identity provider groups to teams, review membership, and edit portal pages. |
+| **[Conversational learning](https://copetus.github.io/ai-prompting-tutorial/)** | Practice writing AI prompts in a guided conversation. |
+| **[ShiftBoard](https://copetus.github.io/shiftboard-prototype/)** | Review shift coverage and assign tasks to operators. |
+
+## Interaction experiments
+
+### O’Reilly Learning Platform
+
+| Interaction | Examples |
+| --- | --- |
+| Note-taking | [Add a note](https://copetus.github.io/JsBin-Experiments/bins/orm-add-note-modal.html) · [Note indicator](https://copetus.github.io/JsBin-Experiments/bins/orm-note-indicator.html) |
+| Highlights and annotations | [Highlight focus](https://copetus.github.io/JsBin-Experiments/bins/orm-highlight-focus.html) · [Annotation colors](https://copetus.github.io/JsBin-Experiments/bins/orm-ucv-annotations-color-options.html) |
+| Lessons and playback | [Video lesson controls](https://copetus.github.io/JsBin-Experiments/bins/incontent-ui.html) · [Lesson components](https://copetus.github.io/oreilly-labs-prototype/components.html) |
+| Dragging | [Draggable author widget](https://copetus.github.io/JsBin-Experiments/) |
+| Focus and feedback | [Assistant focus effect](https://copetus.github.io/JsBin-Experiments/bins/orm-focused-effect.html) · [Task feedback animations](https://copetus.github.io/oreilly-labs-prototype/animation-playground.html) |
+
+### Pointer behavior
+
+[Dot cursor](https://copetus.github.io/JsBin-Experiments/bins/dot-cursor.html)
