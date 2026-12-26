@@ -1,6 +1,6 @@
 # Hi, I'm Salomon
 
-I make thoughtful digital experiences and explore the craft behind clear, useful products.
+I design thoughtful digital experiences that simply work.
 
 ### [View my portfolio](https://salomono.com/)
 
