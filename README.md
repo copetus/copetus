@@ -1,6 +1,6 @@
 # I design thoughtful digital experiences that simply work.
 
-### [View my portfolio](https://salomono.com/)
+### [Portfolio](https://salomono.com/)
 
 I designed and built my portfolio myself using AI-assisted development tools. You can [inspect the source code](https://github.com/copetus/portfolio-site) to see how I put it together.
 
