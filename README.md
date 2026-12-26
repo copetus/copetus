@@ -4,7 +4,7 @@
 
 I designed and built my portfolio myself using AI-assisted development tools. You can [inspect the source code](https://github.com/copetus/portfolio-site) to see how I put it together.
 
-## Product prototypes
+### Product prototypes
 
 <table>
 <tr>
